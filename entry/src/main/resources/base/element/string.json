@@ -1,0 +1,45 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "chess_asset_uri",
+      "value": "ChessSet.glb"
+    },
+    {
+      "name": "group_white_name",
+      "value": "WhitePieces"
+    },
+    {
+      "name": "group_black_name",
+      "value": "BlackPieces"
+    },
+    {
+      "name": "piece_prefix_white",
+      "value": "White"
+    },
+    {
+      "name": "piece_prefix_black",
+      "value": "Black"
+    },
+    {
+      "name": "light_node_name",
+      "value": "mainLight"
+    },
+    {
+      "name": "camera_node_name",
+      "value": "mainCamera"
+    }
+  ]
+}
+
