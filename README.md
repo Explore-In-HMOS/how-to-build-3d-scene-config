@@ -2,7 +2,7 @@
 
 # How to Build 3D Scene Config
 
-A wearable 3D scene setup and resource management sample for HarmonyOS Next smart wearables. The app loads a bundled glTF chess set, inspects the scene node tree, organizes the 32 pieces into logical color groups at runtime, configures a wearable-appropriate light and camera, builds a resource inventory, and lets the user toggle the visibility of each group with a single tap. The codelab teaches how to load, traverse, reorganize, and render a 3D scene efficiently on a watch using ArkGraphics 3D.
+A wearable 3D scene setup and resource management sample for HarmonyOS smart wearables. The app loads a bundled glTF chess set, inspects the scene node tree, organizes the 32 pieces into logical color groups at runtime, configures a wearable-appropriate light and camera, builds a resource inventory, and lets the user toggle the visibility of each group with a single tap. The codelab teaches how to load, traverse, reorganize, and render a 3D scene efficiently on a watch using ArkGraphics 3D.
 
 # Preview
 
